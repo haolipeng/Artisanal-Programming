@@ -1,0 +1,15 @@
+---
+description: "开启 Artisanal Programming / 古法编程：边界审查与执行护栏"
+triggers:
+  - craftcode-master
+---
+
+# craftcode-master 命令
+
+调用 Artisanal Programming / 古法编程 Skill。
+
+默认进入边界审查（Boundary Review）+ 执行护栏（Execution Guard）模式。
+
+# 调用方式
+
+- `/craftcode-master` — 边界审查 + 执行护栏

@@ -1,0 +1,15 @@
+---
+description: "开启 CraftCode 代码临摹模式：一步一步学习和输入代码"
+triggers:
+  - craftcode-step-by-step
+---
+
+# craftcode-step-by-step 命令
+
+调用 Artisanal Programming / 古法编程 Skill 的代码临摹模式（Code Calligraphy Mode）。
+
+适合算法练习、语言学习、面试题训练，以及需要逐行理解和模仿输入的场景。
+
+# 调用方式
+
+- `/craftcode-step-by-step` — 代码临摹模式

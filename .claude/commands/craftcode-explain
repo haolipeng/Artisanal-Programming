@@ -1,0 +1,15 @@
+---
+description: "开启 CraftCode 原理反问模式：解释代码原理并检查理解"
+triggers:
+  - craftcode-explain
+---
+
+# craftcode-explain 命令
+
+调用 Artisanal Programming / 古法编程 Skill 的原理反问模式（Principle Questioning Mode）。
+
+适合核心算法、性能敏感代码、学习场景，以及需要理解执行流、边界条件和性能影响的代码。
+
+# 调用方式
+
+- `/craftcode-explain` — 原理反问模式
